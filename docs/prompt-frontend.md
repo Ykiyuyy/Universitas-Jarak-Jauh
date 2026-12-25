@@ -1,8 +1,10 @@
-Baca AGENTS.md, docs/PRD.md, dan folder design/.
-Tugas: bangun FRONTEND halaman publik saja.
-- Layout Blade dengan komponen navbar, footer, card berita, item FAQ (accordion), dan judul bagian
-- Halaman: beranda, profil, program studi, fasilitas, daftar dan detail berita, daftar dan detail pengumuman, Pusat Bantuan (/bantuan) dan detail FAQ
-- Tailwind CSS dan Alpine.js (menu mobile, accordion FAQ) melalui Vite, bukan CDN
-- Ikuti design/DESIGN.md
-- Data contoh disiapkan di controller; belum ada migration
-Tampilkan rencana dulu. Setelah disetujui, kerjakan, jalankan npm run build, dan periksa semua route.
+Baca AGENTS.md, docs/PRD.md, dan seluruh isi folder design/ (hasil Google Stitch). Semua sudah terinstal, jangan instal ulang.
+
+Jadikan desain tersebut frontend Laravel yang berjalan:
+- Ubah HTML Stitch menjadi layout dan komponen Blade, semirip mungkin dengan desain.
+- Ganti Tailwind CDN dengan Tailwind lewat Vite. Alpine.js untuk menu mobile dan accordion FAQ.
+- Halaman: beranda, profil (visi-misi), program studi, fasilitas, berita (daftar dan detail), pengumuman (daftar dan detail), Pusat Bantuan /bantuan (pencarian dan filter kategori FAQ), dan detail FAQ.
+- Semua link mengarah ke route Laravel. Data contoh di controller, belum pakai database.
+- Jangan ubah folder design/.
+
+Setelah selesai, jalankan npm run build, cek semua route, perbaiki semua error, lalu jalankan aplikasinya dan beri tahu saya alamatnya.

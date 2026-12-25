@@ -1,0 +1,15 @@
+# Menjalankan aplikasi:  docker compose up --build
+# Berhenti:               docker compose down
+# Database memakai PostgreSQL Supabase dari .env (tidak ada service database lokal).
+services:
+  app:
+    build: .
+    container_name: ujjn-app
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      # Port internal container; Caddyfile membaca ${PORT}.
+      PORT: "80"
+    ports:
+      - "${APP_PORT:-8000}:80"
