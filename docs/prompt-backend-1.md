@@ -1,0 +1,1 @@
+Tahap 1. Berdasarkan docs/PRD.md, buat migration, model, relasi, factory, dan seeder. Ambil akun admin awal dari ADMIN_EMAIL dan ADMIN_PASSWORD di .env, dan akun editor dari EDITOR_EMAIL dan EDITOR_PASSWORD. Isi 4 kategori FAQ dan 16 FAQ. Kode harus berjalan di MySQL dan PostgreSQL.

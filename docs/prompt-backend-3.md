@@ -1,0 +1,3 @@
+Tahap 3. Buat CRUD admin untuk semua modul di PRD sesuai desain, dengan Form Request, paginasi, slug unik, dan pencarian memakai whereLike. Unggah gambar melalui Storage dengan disk dari konfigurasi, bukan path tetap. Ganti data contoh di halaman publik dengan data database.
+Modul khusus Pusat Bantuan: CRUD faq_categories dan faqs (admin dan editor), filter kategori, pencarian pertanyaan dan jawaban, status terbit, dan kategori yang masih berisi FAQ tidak boleh dihapus.
+Tambahkan feature test sehingga minimal ada 6: tamu diarahkan ke login, editor 403 pada manajemen pengguna, admin bisa membuat FAQ, FAQ draf 404 di publik, pencarian bantuan menemukan FAQ, kategori berisi FAQ tidak bisa dihapus. Jalankan php artisan test sampai lulus tanpa melemahkan test.

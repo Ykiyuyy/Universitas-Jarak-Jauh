@@ -1,0 +1,1 @@
+Siapkan deploy ke Vercel sebagai container FrankenPHP memakai Dockerfile.vercel, Caddyfile, vercel.json, dan .dockerignore yang sudah ada di akar proyek. Tambahkan $middleware->trustProxies(at: '*'); di withMiddleware pada bootstrap/app.php. Pastikan package-lock.json ter-commit, .env tidak ikut Git, dan npm run build berhasil. Jangan jalankan migrasi saat container dinyalakan.

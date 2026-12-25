@@ -1,0 +1,7 @@
+# Cocokkan versi dengan hasil: composer show --direct  dan  npm ls --depth=0
+laravel/framework ^13
+league/flysystem-aws-s3-v3 ^3
+tailwindcss
+alpinejs
+vite
+laravel-vite-plugin

@@ -1,0 +1,1 @@
+Proyek pindah dari MySQL ke PostgreSQL (Supabase). Periksa migration, seeder, dan query: raw SQL, backtick, fungsi khusus MySQL, LIKE yang peka huruf, GROUP BY longgar, dan perbandingan boolean dengan angka. Perbaiki. Jangan jalankan perintah yang menghapus database.
