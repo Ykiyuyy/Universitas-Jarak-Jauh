@@ -1,0 +1,429 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pusat Bantuan — Universitas Jarak Jauh Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-gold': '#CD4C2E',
+        'accent-gold-bright': '#FF9B82',
+        'on-accent-gold': '#130200',
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EA',
+        'on-success-container': '#0D471E',
+        'warning': '#8C5D00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF3CD',
+        'on-warning-container': '#402D00',
+        'light-primary': '#0D4A3E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C3FDEB',
+        'light-on-primary-container': '#00201A',
+        'light-secondary': '#AB3418',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF8B6F',
+        'light-on-secondary-container': '#3D0700',
+        'light-tertiary': '#155043',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B5EEDD',
+        'light-on-tertiary-container': '#00201A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF7',
+        'light-on-background': '#191C1B',
+        'light-surface': '#F8FAF7',
+        'light-surface-dim': '#D9DAD8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F1',
+        'light-surface-container': '#EDEEEC',
+        'light-surface-container-high': '#E7E9E6',
+        'light-surface-container-highest': '#E1E3E0',
+        'light-on-surface': '#191C1B',
+        'light-surface-variant': '#DBE5E0',
+        'light-on-surface-variant': '#404945',
+        'light-outline': '#707975',
+        'light-outline-variant': '#BFC9C4',
+        'light-inverse-surface': '#2E3130',
+        'light-inverse-on-surface': '#F0F1EF',
+        'light-inverse-primary': '#9AD2C1',
+        'dark-primary': '#9AD2C1',
+        'dark-on-primary': '#00382E',
+        'dark-primary-container': '#0D4A3E',
+        'dark-on-primary-container': '#C3FDEB',
+        'dark-secondary': '#FFB4A3',
+        'dark-on-secondary': '#621100',
+        'dark-secondary-container': '#8A1C01',
+        'dark-on-secondary-container': '#FFDAD2',
+        'dark-tertiary': '#7FB6A7',
+        'dark-on-tertiary': '#00201A',
+        'dark-tertiary-container': '#155043',
+        'dark-on-tertiary-container': '#B5EEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111413',
+        'dark-on-background': '#E1E3E0',
+        'dark-surface': '#111413',
+        'dark-surface-dim': '#111413',
+        'dark-surface-bright': '#373A38',
+        'dark-surface-container-lowest': '#0C0F0E',
+        'dark-surface-container-low': '#191C1B',
+        'dark-surface-container': '#1D201F',
+        'dark-surface-container-high': '#282B29',
+        'dark-surface-container-highest': '#323534',
+        'dark-on-surface': '#E1E3E0',
+        'dark-surface-variant': '#404945',
+        'dark-on-surface-variant': '#BFC9C4',
+        'dark-outline': '#8A938F',
+        'dark-outline-variant': '#404945',
+        'dark-inverse-surface': '#E1E3E0',
+        'dark-inverse-on-surface': '#2E3130',
+        'dark-inverse-primary': '#31685B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Bitter"', 'sans-serif'],
+        'headline': ['"Bitter"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-light-primary text-light-on-primary border-b border-light-tertiary">
+    <div class="max-w-[1240px] mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../beranda/Beranda.html" class="flex items-center gap-3 shrink-0">
+        <div class="w-10 h-10 rounded bg-accent-gold-bright text-on-accent-gold flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">school</span>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary leading-tight">Universitas Jarak Jauh Nusantara</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">Portal Akademik Resmi</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-0.5 shrink-0">
+        <a href="../beranda/Beranda.html" class="px-2.5 py-2 rounded font-label text-label-lg text-light-on-primary hover:bg-light-tertiary transition-colors duration-state-change shrink-0">
+          <span data-design-text-token="label-lg">Beranda</span>
+        </a>
+        <a href="../beranda/Beranda.html#sambutan" class="px-2.5 py-2 rounded font-label text-label-lg text-light-on-primary hover:bg-light-tertiary transition-colors duration-state-change shrink-0">
+          <span data-design-text-token="label-lg">Profil</span>
+        </a>
+        <a href="../beranda/Beranda.html#program-studi" class="px-2.5 py-2 rounded font-label text-label-lg text-light-on-primary hover:bg-light-tertiary transition-colors duration-state-change shrink-0">
+          <span data-design-text-token="label-lg">Program Studi</span>
+        </a>
+        <a href="../beranda/Beranda.html#fasilitas" class="px-2.5 py-2 rounded font-label text-label-lg text-light-on-primary hover:bg-light-tertiary transition-colors duration-state-change shrink-0">
+          <span data-design-text-token="label-lg">Fasilitas</span>
+        </a>
+        <a href="../daftar-berita/DaftarBerita.html" class="px-2.5 py-2 rounded font-label text-label-lg text-light-on-primary hover:bg-light-tertiary transition-colors duration-state-change shrink-0">
+          <span data-design-text-token="label-lg">Berita</span>
+        </a>
+        <a href="../beranda/Beranda.html#pengumuman" class="px-2.5 py-2 rounded font-label text-label-lg text-light-on-primary hover:bg-light-tertiary transition-colors duration-state-change shrink-0">
+          <span data-design-text-token="label-lg">Pengumuman</span>
+        </a>
+        <a href="../pusat-bantuan/PusatBantuan.html" aria-current="page" class="px-2.5 py-2 rounded font-label text-label-lg bg-light-tertiary text-accent-gold-bright shrink-0">
+          <span data-design-text-token="label-lg">Pusat Bantuan</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="../login-admin/LoginAdmin.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-accent-gold-bright text-on-accent-gold font-label text-label-lg transition-colors duration-state-change hover:bg-accent-gold">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">login</span>
+          <span data-design-text-token="label-lg">Masuk</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Pencarian Besar -->
+    <section class="bg-light-primary text-light-on-primary border-b-4 border-accent-gold-bright">
+      <div class="max-w-[920px] mx-auto px-page-margin py-14 text-center flex flex-col items-center gap-gutter-md">
+        <span data-design-text-token="label-md" class="px-3 py-1 rounded-full bg-light-tertiary text-accent-gold-bright font-label text-label-md">Layanan Informasi Mahasiswa</span>
+        <h1 data-design-text-token="display-md" class="font-headline text-display-md text-light-on-primary">Pusat Bantuan &amp; FAQ</h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-primary-container max-w-xl">
+          Cari jawaban cepat seputar pendaftaran mahasiswa baru, perkuliahan daring, pelaksanaan ujian, dan pembayaran UKT.
+        </p>
+
+        <!-- Kotak Pencarian Besar -->
+        <div class="w-full max-w-2xl mt-2">
+          <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="flex items-center bg-light-surface-container-lowest text-light-on-surface rounded-md p-2 shadow-md border border-light-outline-variant gap-2">
+            <span aria-hidden="true" class="material-symbols-outlined text-[24px] text-light-primary ml-3 shrink-0">search</span>
+            <input id="faq-search" type="search" placeholder="Ketik kata kunci pertanyaan, misalnya: jadwal ujian atau UKT..." class="w-full rounded border-0 bg-transparent px-2 py-2.5 font-body text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0 focus-visible:ring-2 focus-visible:ring-light-primary">
+            <button type="button" class="px-6 py-2.5 rounded bg-accent-gold-bright text-on-accent-gold font-label text-label-lg shrink-0 hover:bg-accent-gold transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Cari</span>
+            </button>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Kategori & Accordion FAQ -->
+    <section class="max-w-[960px] mx-auto px-page-margin py-12 flex flex-col gap-gutter-xl">
+      <!-- Filter Kategori -->
+      <div class="flex flex-col gap-3">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Filter Kategori Pertanyaan:</span>
+        <div id="faq-filters" class="flex flex-wrap items-center gap-2">
+          <button type="button" data-cat="Semua" class="faq-cat-btn px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">Semua Kategori</button>
+          <button type="button" data-cat="Pendaftaran" class="faq-cat-btn px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary">Pendaftaran</button>
+          <button type="button" data-cat="Perkuliahan Daring" class="faq-cat-btn px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary">Perkuliahan Daring</button>
+          <button type="button" data-cat="Ujian" class="faq-cat-btn px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary">Ujian</button>
+          <button type="button" data-cat="Pembayaran" class="faq-cat-btn px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary">Pembayaran</button>
+        </div>
+      </div>
+
+      <!-- COMPONENT: accordion-group -->
+      <div id="faq-list" data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-sm">
+        <details open data-cat="Pendaftaran" class="faq-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <summary class="flex items-center justify-between gap-gutter-md px-6 py-4 cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-3">
+              <span data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md shrink-0">Pendaftaran</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Bagaimana syarat dan alur pendaftaran mahasiswa baru UJJN?</span>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-light-primary transition-transform duration-surface-enter group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="px-6 pb-5 pt-3 border-t border-light-outline-variant">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Calon mahasiswa lulusan SMA/SMK/MA atau sederajat dapat mendaftar secara daring melalui portal penerimaan, mengunggah pindaian ijazah dan KTP, serta memilih program studi yang diminati tanpa batasan tahun kelulusan.
+            </p>
+          </div>
+        </details>
+
+        <details data-cat="Perkuliahan Daring" class="faq-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <summary class="flex items-center justify-between gap-gutter-md px-6 py-4 cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-3">
+              <span data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md shrink-0">Perkuliahan Daring</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Apakah mahasiswa wajib hadir tatap muka di kampus?</span>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-light-primary transition-transform duration-surface-enter group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="px-6 pb-5 pt-3 border-t border-light-outline-variant">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Tidak. Seluruh perkuliahan, tutorial webinar, dan pengerjaan tugas dilaksanakan 100% secara daring melalui LMS Nusantara sehingga mahasiswa dapat belajar dari mana saja.
+            </p>
+          </div>
+        </details>
+
+        <details data-cat="Ujian" class="faq-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <summary class="flex items-center justify-between gap-gutter-md px-6 py-4 cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-3">
+              <span data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md shrink-0">Ujian</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bagaimana teknis pelaksanaan Ujian Tengah dan Akhir Semester?</span>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-light-primary transition-transform duration-surface-enter group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="px-6 pb-5 pt-3 border-t border-light-outline-variant">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Mahasiswa dapat memilih skema Ujian Daring Terawas (Online Proctoring) dari rumah menggunakan kamera laptop yang aktif, atau mengikuti ujian berbasis komputer di kantor UPBJJ daerah terdekat.
+            </p>
+          </div>
+        </details>
+
+        <details data-cat="Pembayaran" class="faq-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <summary class="flex items-center justify-between gap-gutter-md px-6 py-4 cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-3">
+              <span data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md shrink-0">Pembayaran</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Metode pembayaran apa saja yang tersedia untuk tagihan UKT?</span>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-light-primary transition-transform duration-surface-enter group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="px-6 pb-5 pt-3 border-t border-light-outline-variant">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Pembayaran Uang Kuliah Tunggal (UKT) dapat dilakukan melalui Virtual Account bank nasional (Mandiri, BNI, BRI, BCA), gerai ritel mitra, serta dompet digital resmi yang terhubung dengan portal akademik.
+            </p>
+          </div>
+        </details>
+
+        <details data-cat="Pendaftaran" class="faq-item group bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <summary class="flex items-center justify-between gap-gutter-md px-6 py-4 cursor-pointer list-none hover:bg-light-surface-container-low transition-colors duration-state-change">
+            <div class="flex items-center gap-3">
+              <span data-design-text-token="label-md" class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md shrink-0">Pendaftaran</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Apakah UJJN menerima mahasiswa alih kredit atau pindahan?</span>
+            </div>
+            <span class="material-symbols-outlined text-[22px] text-light-primary transition-transform duration-surface-enter group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="px-6 pb-5 pt-3 border-t border-light-outline-variant">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Ya, UJJN membuka jalur Rekognisi Pembelajaran Lampau (RPL) dan alih kredit dari perguruan tinggi terakreditasi. Transkrip nilai sebelumnya akan dievaluasi oleh tim program studi.
+            </p>
+          </div>
+        </details>
+      </div>
+
+      <!-- Paginasi -->
+      <nav aria-label="Paginasi FAQ" class="flex items-center justify-between pt-4 border-t border-light-outline-variant">
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Menampilkan 1–5 dari 18 pertanyaan</span>
+        <div class="flex items-center gap-gutter-xs">
+          <button type="button" disabled class="px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-md text-light-on-surface-variant opacity-50 cursor-not-allowed">Sebelumnya</button>
+          <button type="button" class="px-3.5 py-1.5 rounded bg-light-primary font-label text-label-md text-light-on-primary">1</button>
+          <button type="button" class="px-3.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-on-surface hover:border-light-primary">2</button>
+          <button type="button" class="px-3.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-on-surface hover:border-light-primary">3</button>
+          <button type="button" class="px-3.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-on-surface hover:border-light-primary">4</button>
+          <button type="button" class="px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md text-light-primary hover:border-light-primary">Berikutnya</button>
+        </div>
+      </nav>
+
+      <!-- Helpdesk Callout -->
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-light-primary text-accent-gold-bright flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">support_agent</span>
+          </div>
+          <div>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Masih Membutuhkan Bantuan Lanjutan?</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Tim Helpdesk Akademik siap melayani melalui email halo@ujjn.ac.id pada hari kerja.</p>
+          </div>
+        </div>
+        <a href="mailto:halo@ujjn.ac.id" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg shrink-0 hover:bg-light-tertiary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Hubungi Helpdesk</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-primary text-light-on-primary border-t-4 border-accent-gold-bright">
+    <div class="max-w-[1240px] mx-auto px-page-margin py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded bg-accent-gold-bright text-on-accent-gold flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+          </div>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary">UJJN</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">
+          Universitas Jarak Jauh Nusantara. Jl. Pendidikan Digital No. 88, Jakarta Selatan 12540.
+        </p>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-accent-gold-bright">Navigasi Portal</h3>
+        <a href="../beranda/Beranda.html" class="font-body text-body-md text-light-primary-container hover:text-light-on-primary">Beranda</a>
+        <a href="../beranda/Beranda.html#sambutan" class="font-body text-body-md text-light-primary-container hover:text-light-on-primary">Profil Kampus</a>
+        <a href="../beranda/Beranda.html#program-studi" class="font-body text-body-md text-light-primary-container hover:text-light-on-primary">Program Studi</a>
+        <a href="../beranda/Beranda.html#fasilitas" class="font-body text-body-md text-light-primary-container hover:text-light-on-primary">Fasilitas Daring</a>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-accent-gold-bright">Layanan Informasi</h3>
+        <a href="../daftar-berita/DaftarBerita.html" class="font-body text-body-md text-light-primary-container hover:text-light-on-primary">Berita Kampus</a>
+        <a href="../beranda/Beranda.html#pengumuman" class="font-body text-body-md text-light-primary-container hover:text-light-on-primary">Pengumuman Resmi</a>
+        <a href="../pusat-bantuan/PusatBantuan.html" class="font-body text-body-md text-light-primary-container hover:text-light-on-primary">Pusat Bantuan &amp; FAQ</a>
+        <a href="../login-admin/LoginAdmin.html" class="font-body text-body-md text-light-primary-container hover:text-light-on-primary">Portal Admin</a>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-accent-gold-bright">Kontak Resmi</h3>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">halo@ujjn.ac.id</p>
+        <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary-container tabular-nums">(021) 500-889</p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-primary-container">Senin–Jumat, 08.00–17.00 WIB</p>
+      </div>
+    </div>
+    <div class="border-t border-light-tertiary">
+      <div class="max-w-[1240px] mx-auto px-page-margin py-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">© 2026 Universitas Jarak Jauh Nusantara. Seluruh hak cipta dilindungi.</p>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary-container">Terakreditasi Unggul BAN-PT</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btns = document.querySelectorAll('.faq-cat-btn');
+      var items = document.querySelectorAll('.faq-item');
+      var searchInput = document.getElementById('faq-search');
+      var activeCat = 'Semua';
+
+      function filterFaqs() {
+        var q = (searchInput.value || '').toLowerCase();
+        items.forEach(function (el) {
+          var matchCat = activeCat === 'Semua' || el.getAttribute('data-cat') === activeCat;
+          var matchText = !q || el.textContent.toLowerCase().indexOf(q) !== -1;
+          el.hidden = !(matchCat && matchText);
+        });
+      }
+
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeCat = btn.getAttribute('data-cat');
+          btns.forEach(function (b) {
+            b.className = 'faq-cat-btn px-4 py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-primary';
+          });
+          btn.className = 'faq-cat-btn px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg';
+          filterFaqs();
+        });
+      });
+
+      searchInput.addEventListener('input', filterFaqs);
+    })();
+  </script>
+
+
+</body></html>
