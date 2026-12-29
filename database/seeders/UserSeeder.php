@@ -11,10 +11,10 @@ class UserSeeder extends Seeder
 {
     public function run(): void
     {
-        $adminEmail = env('ADMIN_EMAIL');
-        $adminPassword = env('ADMIN_PASSWORD');
-        $editorEmail = env('EDITOR_EMAIL');
-        $editorPassword = env('EDITOR_PASSWORD');
+        $adminEmail = config('seed-users.admin.email');
+        $adminPassword = config('seed-users.admin.password');
+        $editorEmail = config('seed-users.editor.email');
+        $editorPassword = config('seed-users.editor.password');
 
         if (! $adminEmail || ! $adminPassword || ! $editorEmail || ! $editorPassword) {
             throw new RuntimeException(

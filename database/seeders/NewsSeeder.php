@@ -12,7 +12,7 @@ class NewsSeeder extends Seeder
 {
     public function run(): void
     {
-        $editor = User::where('email', env('EDITOR_EMAIL'))->first();
+        $editor = User::where('email', config('seed-users.editor.email'))->first();
 
         if (! $editor) {
             throw new RuntimeException('Akun editor belum ada. Jalankan UserSeeder terlebih dahulu.');
