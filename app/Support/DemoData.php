@@ -13,7 +13,7 @@ class DemoData
         return [
             'title' => 'Belajar dari Mana Saja, Lulus dengan Kualitas Nyata',
             'subtitle' => 'Universitas Jarak Jauh Nusantara menghadirkan pendidikan tinggi yang fleksibel, terjangkau, dan tetap unggul — dirancang khusus untuk mahasiswa yang tidak bisa hadir tetap di kampus.',
-            'image' => 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80',
+            'image' => '/img/stitch/image_1.jpg',
             'stats' => [
                 ['value' => '25.000+', 'label' => 'Mahasiswa aktif'],
                 ['value' => '5', 'label' => 'Program studi'],
